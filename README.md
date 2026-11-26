@@ -1,42 +1,33 @@
-
-<p align="center">
+ <p align="center">
   <img src="https://readme-typing-svg.herokuapp.com/?lines=Welcome+!&center=true&color=FFFFFF&width=300&height=45">
 </p>
 
-# Hello! 👋
+# Smit Patel | Backend Developer
+
+Node.js · Express · MongoDB · MySQL · REST APIs · Microservices
+
+🌐  [**Portfolio-Website**](https://myportfolio-two-zeta-33.vercel.app/) | 💼 [**LinkedIn-Connect with me**](https://www.linkedin.com/in/smit-patel-cte-gecbvn-it-a93a53325) | 🧩 [**LeetCode-Profile**](https://leetcode.com/u/gxu2mYxF7X/)
 
 <p>
   <img src="https://komarev.com/ghpvc/?username=SMIT5629&label=Profile%20views&color=0e75b6&style=flat" />
 </p>
 
-I am currently pursuing my **B.E. at Government Engineering College, Bhavnagar**.
+I'm currently pursuing my **B.E. at Government Engineering College, Bhavnagar**.
 
-I am enthusiastic about:
-- **Web Development**
-- **Modern Frameworks & Technologies**
-- **Backend Development**
-- **Artificial Intelligence**
+I enjoy building web applications and have a particular interest in backend development. I like understanding how things work behind the scenes, from handling API requests to managing databases.
 
+Having worked with the MERN stack, I'm now expanding my knowledge of **AI-Developemt,AI Automation,system design, microservices, Docker, CI/CD, and database optimization**. I also practice Data Structures and Algorithms to strengthen my problem-solving skills.
 
-I love exploring how things work — especially on the backend side — and I’m aiming to master as many backend concepts and technologies as possible.
+I enjoy working on real-world projects, exploring new technologies, and continuously improving as a developer.
+## Tech Stack
 
-I’m currently improving my skills in web development, both on the frontend and backend. I’m learning the MERN stack in a structured way and trying to understand how APIs work—how to build them and how to integrate them properly. I’ve also started exploring AI tools and some basic machine learning concepts. Alongside this, I’m learning more about databases, writing better queries, and understanding how to optimize them. I’m also practicing Data Structures and Algorithms to strengthen my problem-solving skills.
+<img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,mysql,redis,react,html,css,js,tailwind,python,c,git,github,vscode,docker,postman" />
 
+## Contact
 
+📧 **Email:** ptlsmit21@gmail.com  
+🌐 **Portfolio:** [https://myportfolio-two-zeta-33.vercel.app/](https://myportfolio-two-zeta-33.vercel.app/)
 
-## Technologies, Programming & Concepts I Know
+### 💡 Fun Fact
 
-**Databases**  
-MySQL (RDBMS) &nbsp;&nbsp;|&nbsp;&nbsp; MongoDB(nosql)  
-
-**Programming & Web**  
-C &nbsp;|&nbsp; Python &nbsp;|&nbsp;JavaScript &nbsp;|&nbsp; HTML & CSS &nbsp;|&nbsp; Node.js Basics &nbsp;|&nbsp; Reactjs &nbsp;|&nbsp; Expressjs 
-
-**CS Concepts**  
-DSA (Array,string,linkedlist,queue,stack,tree)
-
-
----
-
-### 💡 Fun Fact:
-> _"Code is like humor. When you have to explain it, it’s bad."_ 😄
+> _"Code is like humor. When you have to explain it, it's bad."_ 😄
